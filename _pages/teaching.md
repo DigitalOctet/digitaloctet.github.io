@@ -12,3 +12,4 @@ author_profile: false
 {% endfor %} -->
 
 * [Fall 2023] **Teaching Assistant**, Introduction to Computer Systems, Peking University.
+* [Fall 2025] **Teaching Assistant**, Introduction to Discrete Mathematics, Peking University.

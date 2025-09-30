@@ -18,6 +18,13 @@ author_profile: false
   [<a href="https://dl.acm.org/doi/pdf/10.1145/3725985">PDF</a>][<a href="https://doi.org/10.1145/3725985">DOI</a>]
 </p>
 
+<p>
+  <b style="font-size: 20px;">GPU-Accelerated Loopy Belief Propagation for Program Analysis</b><br>
+  <b>Haoyu Feng</b>, Xin Zhang<br>
+  Preprint.<br>
+  [<a href="https://arxiv.org/pdf/2509.22337">PDF</a>][<a href="https://arxiv.org/abs/2509.22337">arXiv</a>]
+</p>
+
 <!-- New style rendering if publication categories are defined -->
 <!-- {% if site.publication_category %}
   {% for category in site.publication_category  %}
